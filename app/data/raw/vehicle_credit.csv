@@ -1,0 +1,6 @@
+harga_kendaraan,uang_muka,jenis_asuransi,zona_wilayah,umur_pemohon,penghasilan_bulanan,lama_kerja,cicilan_bulanan,status_kredit
+150000000,30000000,Comprehensive,Jakarta,25,10000000,5,3000000,Lancar
+120000000,20000000,TLO,Surabaya,30,8000000,7,2500000,Macet
+80000000,10000000,Comprehensive,Bandung,22,7000000,2,2000000,Lancar
+100000000,15000000,TLO,Medan,28,9000000,4,2200000,Macet
+130000000,25000000,Comprehensive,Jakarta,35,12000000,10,3500000,Lancar
